@@ -1,0 +1,20 @@
+{
+  "name": "web-clock-app",
+  "version": "1.0.0",
+  "description": "A simple web application that displays a clock.",
+  "main": "src/clock.js",
+  "scripts": {
+    "start": "live-server public"
+  },
+  "keywords": [
+    "clock",
+    "web",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
